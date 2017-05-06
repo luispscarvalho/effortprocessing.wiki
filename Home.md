@@ -9,6 +9,6 @@ To run the scripts you must:
 
 You must run the "run_me_first.R" script prior to others. It will install dependencies and instantiate the ECCOBA function.
 
-ECCOBA is composed of two functions. 
+ECCOBA is composed of two functions. eccoba.caller <- function(effort_data, smells_churn_data, minimal_timeframe = 10, minimal_correlation = 0.75)
 
 
