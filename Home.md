@@ -16,7 +16,7 @@ ECCOBA is composed of two functions:
 
 Call "eccoba.caller" function to initiate a recursive analysis of effort x smells datasets.
 
-Effort X Smells analysis routines can be found at *_effort_analysis.R, one to each analyzed software project:
+Effort X Smells analysis routines can be found at '*_effort_analysis.R' files, one to each software project:
 
 1. dbfit -> dbfit_effort_analysis.R
 2. google-guava -> gguava_effort_analysis.R
